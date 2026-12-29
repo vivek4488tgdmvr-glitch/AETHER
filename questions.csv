@@ -1,0 +1,41 @@
+id,unit,question,answer_format
+Q01,1,How many unique orders (unique `order_id`) are in the cleaned data?,integer
+Q02,1,How many duplicate rows must be removed from `train.csv`?,integer
+Q03,1,"After removing duplicates, how many `sales` cells are missing (any missing token)?",integer
+Q04,1,"After removing duplicates, how many `profit` cells are missing?",integer
+Q05,1,"After removing duplicates, how many rows have a negative `quantity` (before correcting it)?",integer
+Q06,1,"How many distinct spellings of `region` exist in the raw file (exact strings, including spaces/case)?",integer
+Q07,1,What is the mean `discount` of the cleaned data?,decimal (e.g. 0.1432)
+Q08,1,What is the median `quantity` after correcting negative quantities?,number
+Q09,1,How many unique `customer_id` values are in the cleaned data?,integer
+Q10,1,How many orders were placed in the calendar year 2021?,integer
+Q11,2,Which region has the highest total `profit`?,East / West / Central / South
+Q12,2,What is the total `sales` of the Central region?,number
+Q13,2,Which category has the highest total `sales`?,Technology / Furniture / Office Supplies
+Q14,2,What is the total `profit` of the Technology category?,number
+Q15,2,Which year (2019-2022) has the highest total `sales`?,"year, e.g. 2021"
+Q16,2,"Across all years combined, which calendar month number (1-12) has the highest total `sales`?",1-12
+Q17,2,"What is the year-on-year growth in total `sales`, 2022 vs 2021, in percent?",number in % (e.g. 12.3)
+Q18,2,How many orders are in the Furniture category AND the South region?,integer
+Q19,2,What is the average `sales` per order in the Office Supplies category?,number
+Q20,2,Which region has the lowest mean `discount`?,East / West / Central / South
+Q21,3,Pearson correlation between `discount` and `profit`?,number
+Q22,3,Spearman correlation between `discount` and `profit`?,number
+Q23,3,Pearson correlation between `sales` and `profit`?,number
+Q24,3,Mean of `sales`?,number
+Q25,3,Median of `sales`?,number
+Q26,3,Sample standard deviation (ddof=1) of `sales`?,number
+Q27,3,Skewness of `sales` (pandas `.skew()`)?,number
+Q28,3,How many `sales` outliers by the 1.5xIQR rule (pandas default quantiles)?,integer
+Q29,3,Sample covariance between `discount` and `profit`?,number
+Q30,3,Slope of the simple linear regression of `profit` (y) on `sales` (x)?,number
+Q31,3,R-squared of the regression in Q30?,number
+Q32,3,Which region has the highest standard deviation of `profit`?,East / West / Central / South
+Q33,4,Which month (YYYY-MM) has the highest total `sales` of all 48 months?,YYYY-MM
+Q34,4,Which category leads in total `sales` in 2019?,Technology / Furniture / Office Supplies
+Q35,4,Which category leads in total `sales` in 2020?,Technology / Furniture / Office Supplies
+Q36,4,Which category leads in total `sales` in 2021?,Technology / Furniture / Office Supplies
+Q37,4,Which category leads in total `sales` in 2022?,Technology / Furniture / Office Supplies
+Q38,4,Total `sales` in December 2022?,number
+Q39,4,"3-month rolling mean of monthly `sales` ending December 2022 (mean of Oct, Nov, Dec 2022 totals)?",number
+Q40,4,"Of the 47 month-to-month changes in monthly `sales`, in how many did sales increase?",integer
